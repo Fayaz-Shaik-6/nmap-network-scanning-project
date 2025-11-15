@@ -1,8 +1,7 @@
 “Project 2 – Nmap Scanning & TryHackMe”
 
-Copy–paste this:
 
-🔍 Project 2 – Network Scanning with Nmap & TryHackMe
+ Network Scanning with Nmap & TryHackMe
 
 This project demonstrates foundational cybersecurity skills using Nmap, the industry-standard network scanning tool, and the TryHackMe Nmap room for hands-on learning.
 
@@ -54,7 +53,6 @@ Plus basic practical Nmap scanning inside AttackBox
 
 Screenshots from TryHackMe are included in /screenshots/.
 
-(No need to complete full Practical Task 14 — optional.)
 
 🎯 Skills Demonstrated
 
@@ -78,13 +76,6 @@ Screenshot of TryHackMe room progress
 
 GitHub repository folder /screenshots/ contains all results
 
-📝 Resume Bullet Points (Copy–Paste)
-
-✔ Performed network reconnaissance using Nmap including host discovery, port scanning, version detection, and OS fingerprinting.
-✔ Executed vulnerability detection using Nmap NSE scripts.
-✔ Completed hands-on Nmap scenarios in TryHackMe AttackBox.
-✔ Demonstrated knowledge of scan types (SYN, UDP, Xmas, ICMP) and NSE categories.
-✔ Documented results and added all evidence to GitHub for recruiter visibility.
 
 📂 GitHub Folder Structure 
 
