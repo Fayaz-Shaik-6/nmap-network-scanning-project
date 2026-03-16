@@ -1,94 +1,129 @@
-“Project 2 – Nmap Scanning & TryHackMe”
+# 🔍 **Project 2 – Nmap Scanning & TryHackMe**
 
+## 🎖️ **Network Scanning Mastery**
+This project demonstrates **foundational cybersecurity skills** using **Nmap** (industry-standard network scanning tool) and the **TryHackMe Nmap room** for hands-on learning.
 
- Network Scanning with Nmap & TryHackMe
+<div align="center">
+<img src="https://img.shields.io/badge/Nmap-Network%20Scanning-red?style=for-the-badge&logo=nmap&logoColor=white" alt="Nmap">
+<img src="https://img.shields.io/badge/TryHackMe-Learning%20Platform-blue?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe">
+<img src="https://img.shields.io/badge/Kali%20Linux-Pentesting-green?style=for-the-badge&logo=kali-linux&logoColor=white" alt="Kali Linux">
+</div>
 
-This project demonstrates foundational cybersecurity skills using Nmap, the industry-standard network scanning tool, and the TryHackMe Nmap room for hands-on learning.
+***
 
-🔧 Tools Used
+## 🔧 **Tools Used**
+| Tool | Platform | Purpose |
+|------|----------|---------|
+| **Nmap** | Kali Linux / TryHackMe AttackBox | Network scanning & enumeration |
+| **Windows PowerShell** | Windows | Nmap execution |
+| **TryHackMe Nmap Room** | Browser-based | Hands-on learning |
 
-Nmap (Kali/TryHackMe AttackBox)
+***
 
-Windows PowerShell + Nmap
+## 🥇 **Part A – Local Network Scanning (Nmap)**
 
-TryHackMe Nmap Learning Room
+**🎯 Objective:** Identify devices, open ports, services, OS fingerprints, and vulnerabilities on local network.
 
-🥇 Part A — Local Network Scanning (Nmap)
+### **Commands Executed:**
 
-Performed multiple Nmap scans on the local network to identify devices, open ports, running services, operating system fingerprints, and potential vulnerabilities.
+```bash
+# 1. Ping Sweep (Device Discovery)
+nmap -sn 192.168.1.0/24
 
-Commands used:
+# 2. Service Version Detection
+nmap -sV 192.168.1.120
 
-nmap -sn 192.168.1.0/24          # Discover devices on network
-nmap -sV 192.168.1.120           # Service version scan
-nmap -O 192.168.1.120            # OS detection
-nmap --script vuln 192.168.1.120 # Vulnerability detection
+# 3. OS Fingerprinting
+nmap -O 192.168.1.120
 
+# 4. Vulnerability Scanning
+nmap --script vuln 192.168.1.120
+```
 
-Screenshots:
+**📸 Screenshots Available:**
+- ✅ **Nmap ping sweep**
+- ✅ **Service/version scan**
+- ✅ **OS detection scan**
+- ✅ **Vulnerability script scan**
 
-Nmap ping sweep
+*All screenshots in `/screenshots/` folder* 👇
 
-Service/version scan
+***
 
-OS detection scan
+## 🧪 **Part B – TryHackMe Nmap Room**
 
-Vulnerability script scan
+**✅ Completed Tasks:**
+- **Task 1:** Deploy
+- **Task 2:** Introduction  
+- **Task 3:** Nmap Switches
+- **Task 10:** NSE Scripts Overview
+- **Bonus:** Practical scanning in AttackBox
 
-(All added inside /screenshots/ folder.)
+**📸 TryHackMe progress screenshots** included in `/screenshots/`
 
-🧪 Part B — TryHackMe Nmap Room (Completed Tasks)
+***
 
-Completed the essential learning tasks from the TryHackMe “Nmap” room:
+## 🎯 **Skills Demonstrated**
 
-Task 1: Deploy
+<div align="center">
 
-Task 2: Introduction
+| **Category** | **Skills** |
+|--------------|------------|
+| 🔎 **Scanning** | Network enumeration, port scanning |
+| 🕵️ **Recon** | Reconnaissance techniques |
+| 👤 **Fingerprinting** | Service & OS detection |
+| 🐛 **Vulnerabilities** | NSE script usage, basic vuln discovery |
+| 📡 **Scan Types** | SYN, UDP, Xmas, NULL scans |
 
-Task 3: Nmap Switches
+</div>
 
-Task 10: NSE Scripts Overview
+***
 
-Plus basic practical Nmap scanning inside AttackBox
+## 📄 **Project Evidence**
 
-Screenshots from TryHackMe are included in /screenshots/.
+| **Item** | **Location** |
+|----------|--------------|
+| 🖼️ **Nmap scan screenshots** | `/screenshots/` |
+| 📊 **TryHackMe progress** | `/screenshots/tryhackme-progress.png` |
+| 📁 **Complete repository** | [GitHub Repo](https://github.com/) |
 
+***
 
-🎯 Skills Demonstrated
+## 📂 **GitHub Folder Structure**
 
-Network scanning & enumeration
-
-Reconnaissance techniques
-
-Service & OS fingerprinting
-
-NSE script usage
-
-Vulnerability discovery basics
-
-Understanding of scan types (Syn, UDP, Xmas, etc.)
-
-📄 Project Evidence
-
-Screenshots of Nmap scans
-
-Screenshot of TryHackMe room progress
-
-GitHub repository folder /screenshots/ contains all results
-
-
-📂 GitHub Folder Structure 
-
-Inside your GitHub repo, create:
-
+```
 project-2-nmap/
-   ├── screenshots/
-   │      ├── nmap-sn.png
-   │      ├── nmap-sv.png
-   │      ├── nmap-os.png
-   │      ├── nmap-vuln.png
-   │      └── tryhackme-progress.png
-   └── README-project2.md  (or add to main README)
+├── screenshots/
+│   ├── nmap-sn.png              # Ping sweep
+│   ├── nmap-sv.png              # Service scan
+│   ├── nmap-os.png              # OS detection
+│   ├── nmap-vuln.png            # Vuln scan
+│   └── tryhackme-progress.png   # THM completion
+└── README-project2.md
+```
 
+*Or keep everything in main `/screenshots/` folder – both work great!*
 
-(Or simply keep everything in your main /screenshots/ folder — that’s also fine.)
+***
+
+<div align="center">
+
+# 🚀 **Ready to Scan?**
+
+```bash
+git clone https://github.com/[username]/cybersecurity-projects.git
+cd project-2-nmap/screenshots/
+# Check all the awesome scans! 🔥
+```
+
+**💻 Author:** *Venkata Varma Vatsavayi*  
+**🛡️ Cybersecurity Enthusiast | Nmap Practitioner**
+
+[
+[
+
+</div>
+
+***
+
+Would you like me to add specific badge colors, include a live TryHackMe profile link, or create a combined cybersecurity projects README?
